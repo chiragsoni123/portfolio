@@ -1,0 +1,100 @@
+/* Styles for the Services page (services/index.html). Also uses css/style.css and css/projects.css */
+
+/* quick links at the top */
+.sv-index {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: -24px 0 48px;
+}
+.sv-index a {
+  font: 12px "JetBrains Mono", monospace;
+  border: 1px solid var(--ink);
+  padding: 7px 14px;
+  text-decoration: none;
+}
+.sv-index a:hover { background: var(--ink); color: #fff; }
+
+/* one service */
+.sv {
+  display: grid;
+  grid-template-columns: 1fr 1.15fr;
+  gap: 56px;
+  padding: 52px 0;
+  border-top: 1px solid var(--ink);
+  scroll-margin-top: 84px;
+}
+.sv-num { color: var(--red); }
+.sv-left h3 {
+  font-size: clamp(28px, 3.6vw, 42px);
+  margin: 8px 0 14px;
+}
+.sv-sum {
+  margin: 0 0 24px;
+  max-width: 460px;
+  font-size: 17px;
+  color: var(--muted);
+}
+.sv-img {
+  aspect-ratio: 4 / 3;
+  max-width: 460px;
+  background: #1b1b1b;
+  overflow: hidden;
+}
+.sv-img img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.sv-right .lab { margin-top: 26px; }
+.sv-right .lab:first-child { margin-top: 0; }
+.sv-best { margin: 8px 0 0; font-size: 16px; }
+.ticks, .plain {
+  list-style: none;
+  margin: 10px 0 0;
+  padding: 0;
+  display: grid;
+  gap: 8px;
+}
+.ticks li, .plain li { font-size: 15px; padding-left: 24px; position: relative; }
+.ticks li::before { content: "\2713"; position: absolute; left: 0; color: #2f9e4f; }
+.plain li::before { content: "\2192"; position: absolute; left: 0; color: var(--red); }
+.sv-right .pchips { margin-top: 10px; }
+.sv-right .btn { margin-top: 28px; }
+
+/* blocks under the services */
+.sv-block {
+  padding: 52px 0 12px;
+  border-top: 1px solid var(--ink);
+}
+.sv-h {
+  font-size: clamp(26px, 3.4vw, 38px);
+  color: var(--ink);
+  margin: 0 0 28px;
+}
+.sv-cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+.sv-steps {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+.step { border-top: 2px solid var(--red); padding-top: 14px; }
+.step b { color: var(--red); font-weight: 400; font-size: 13px; }
+.step h3 { font-size: 22px; margin: 6px 0; }
+.step p { margin: 0; font-size: 15px; color: var(--muted); }
+.sv-plans { margin: 0; max-width: 820px; }
+.sv-block + .pcta, .sv-block:last-of-type { margin-bottom: 48px; }
+
+@media (max-width: 820px) {
+  .sv-index { margin-top: -16px; }
+  .sv { grid-template-columns: 1fr; gap: 28px; padding: 40px 0; }
+  .sv-cards, .sv-steps { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 480px) {
+  .sv-cards, .sv-steps { grid-template-columns: 1fr; }
+}

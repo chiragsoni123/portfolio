@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Projects – Chirag Soni</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/projects.css">
+</head>
+<body>
+
+<!-- Top bar -->
+<header class="phead"><div class="wrap">
+  <a class="brand" href="../index.html#top">CHIRAG SONI</a>
+  <div class="pnav">
+  <button class="menu-btn" aria-expanded="false" aria-label="Open or close the menu">Menu</button>
+  <div class="menu-links">
+    <a href="../index.html#top">Home</a>
+    <a href="../services/index.html">Services</a>
+    <a class="cur" href="index.html">Projects</a>
+    <a href="../resume/ChiragSoni_resume.pdf" target="_blank" rel="noopener">Resume</a>
+    <a class="menu-only" data-whatsapp href="https://wa.me/919887742070" target="_blank" rel="noopener">WhatsApp</a>
+    <a class="btn" href="../index.html#contact">Get in Touch</a>
+  </div>
+</div>
+</div></header>
+
+<!-- The list of projects is built from the files in projects/data/ -->
+<main class="wrap pmain">
+  <div class="mono">Projects</div>
+  <h2>All projects</h2>
+  <p class="intro">Select a project to see the full story, screenshots and results.</p>
+  <div class="icards" id="plist"></div>
+  <div class="pcta"><h3>Have a project in mind?</h3><a class="btn red" href="../index.html#contact">Start a project</a></div>
+</main>
+
+<footer><div class="wrap"><span>© <span id="y"></span> Chirag Soni. All rights reserved.</span><nav><a href="../index.html#top">Home</a><a href="../services/index.html">Services</a><a href="index.html">Projects</a><a href="../resume/ChiragSoni_resume.pdf" target="_blank" rel="noopener">Resume</a><a href="../index.html#contact">Contact</a></nav></div></footer>
+
+<script src="project-list.js"></script>
+<script src="loader.js"></script>
+<script src="render.js"></script>
+<script src="../js/menu.js"></script>
+<script src="../js/whatsapp.js"></script>
+<script>renderProjectList('plist');</script>
+</body>
+</html>
